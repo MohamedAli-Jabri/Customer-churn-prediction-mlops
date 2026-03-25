@@ -1,0 +1,36 @@
+# ========================
+# BASE DATA SCIENCE
+# ========================
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+
+# ========================
+# SERIALIZATION / MODELS
+# ========================
+joblib
+mlflow
+
+# ========================
+# PIPELINE & DATA PROCESSING
+# ========================
+category_encoders
+
+# ========================
+# TESTING & QUALITY
+# ========================
+pytest
+flake8
+black
+bandit
+
+# ========================
+# OPTIONAL
+# ========================
+python-dotenv
+plotly
+fastapi
+uvicorn
+xgboost==1.7.6

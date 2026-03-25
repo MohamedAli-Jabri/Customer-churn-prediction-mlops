@@ -1,0 +1,11 @@
+[flake8]
+# Dossiers à exclure
+exclude =
+    venv/,
+    .git/,
+    __pycache__/,
+    env/,  # si tu as un autre dossier pour virtualenv
+    node_modules/  # si tu as ce dossier pour le frontend Flutter
+# Longueur maximale d'une ligne
+max-line-length = 120
+

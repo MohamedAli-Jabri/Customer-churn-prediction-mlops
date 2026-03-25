@@ -1,0 +1,29 @@
+# Environnements
+venv/
+mlops_env/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# MLflow & Models
+mlruns/
+mlflow_artifacts/
+mlflow.db
+*.pkl
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook (if added later)
+.ipynb_checkpoints/
+
+# Docker
+docker-compose.override.yml

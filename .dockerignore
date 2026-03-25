@@ -1,0 +1,21 @@
+# Fichiers et dossiers à ignorer
+mlops_env/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.DS_Store
+.git/
+.gitignore
+.env
+*.log
+*.tmp
+test_*
+.ipynb_checkpoints/
+*.ipynb
+README.md
+.vscode/
+.idea/
