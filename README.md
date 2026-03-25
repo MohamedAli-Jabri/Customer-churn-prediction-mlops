@@ -97,7 +97,7 @@ Le projet inclut des normes de code et de sécurité :
 ---
 
 ## 🧑‍💻 Auteurs
-- **Mohamed Ali JABRI** (4DS6)
+- **Mohamed Ali JABRI**
 
 ---
 
